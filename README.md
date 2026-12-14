@@ -1,13 +1,17 @@
 # Vercel Templates Discovery
 
+
+> **Archived; no longer maintained.** The official [Vercel CLI](https://www.npmjs.com/package/vercel) now searches and inspects the template catalog. For new projects, use `vercel templates search "AI chatbot" --json` or `vercel templates inspect <slug> --json` with an up-to-date CLI.
+>
+> This repository, its existing releases, and the final catalog snapshot remain available for reference. The snapshot is not kept current. The local SQLite and Ollama workflows below are historical, not features of the official CLI.
+
 [![PyPI](https://img.shields.io/pypi/v/vercel-templates-discovery)](https://pypi.org/project/vercel-templates-discovery/)
 [![npm](https://img.shields.io/npm/v/@imkxnny/vercel-templates-discovery)](https://www.npmjs.com/package/@imkxnny/vercel-templates-discovery)
-[![CI](https://github.com/imKXNNY/vercel-templates-discovery/actions/workflows/ci.yml/badge.svg)](https://github.com/imKXNNY/vercel-templates-discovery/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Discover, index, and search the [Vercel Templates](https://vercel.com/templates) gallery from your terminal or agent.
 
-No public Vercel API exists — this tool builds a local, searchable catalog with install commands, metadata, and semantic search so you can find the right starter template in seconds.
+This project was built as an unofficial way to search a locally indexed catalog with install commands, metadata, and optional semantic search.
 
 ## Quick start
 
